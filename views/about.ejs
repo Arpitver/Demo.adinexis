@@ -1,0 +1,60 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+
+<section class="section-navy" style="padding-bottom: 2rem;">
+  <div class="container">
+    <p class="eyebrow">About Adinexis</p>
+    <h1>Founded by two engineers who saw too many businesses still operating by hand.</h1>
+    <p class="lede">Adinexis is a software and automation consultancy founded by Jainam Shah and Arpit Verma, based in Lucknow. We are an early-stage practice — and we would rather state that plainly than overstate our track record.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="grid-2 reveal-group">
+      <div class="card founder-card reveal-item">
+        <div class="founder-avatar">JS</div>
+        <div>
+          <h3>Jainam Shah</h3>
+          <p style="color: var(--accent-deep); font-weight: 600; font-size: 0.9rem; margin-bottom: 0.6rem;">Co-Founder</p>
+          <p>Leads client engagement, scoping, and identifying the right initial project for each organization we work with.</p>
+          <a href="<%= waLinks.jainam %>" target="_blank" rel="noopener" class="btn btn-whatsapp" style="margin-top: 0.5rem;"><%- include('partials/icon-whatsapp') %> +91 94098 32410</a>
+        </div>
+      </div>
+      <div class="card founder-card reveal-item">
+        <div class="founder-avatar">AV</div>
+        <div>
+          <h3>Arpit Verma</h3>
+          <p style="color: var(--accent-deep); font-weight: 600; font-size: 0.9rem; margin-bottom: 0.6rem;">Co-Founder</p>
+          <p>Leads technical delivery — converting what is agreed in scoping into a system that actually ships.</p>
+          <a href="<%= waLinks.arpit %>" target="_blank" rel="noopener" class="btn btn-whatsapp" style="margin-top: 0.5rem;"><%- include('partials/icon-whatsapp') %> +91 90262 57523</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-navy">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Operating Principles</p>
+      <h2>No invented case studies. No fabricated clients.</h2>
+      <p>We lead with what we can demonstrably deliver today — AI agents, automation, and custom software — rather than an extensive list of unproven services. As engagements are completed, this page and our case studies will expand with verified outcomes, not placeholders.</p>
+    </div>
+    <div class="card reveal">
+      <p style="margin:0;">If you are our next engagement, you are working directly with both founders on every call — not a layer of account management standing between you and the people doing the work.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container text-center reveal">
+    <h2 style="margin-bottom: 1rem;">Considering us for an upcoming project?</h2>
+    <div class="hero-ctas" style="justify-content:center;">
+      <a href="/contact" class="btn btn-primary btn-lg">Get in Touch</a>
+      <a href="<%= waLinks.jainam %>" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg"><%- include('partials/icon-whatsapp') %> WhatsApp Us</a>
+    </div>
+  </div>
+</section>
+
+<%- include('partials/footer') %>

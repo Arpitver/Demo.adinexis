@@ -1,0 +1,54 @@
+<div class="utility-bar">
+  <div class="container utility-row">
+    <div class="utility-links">
+      <a href="mailto:hello@adinexis.com">hello@adinexis.com</a>
+      <span class="utility-status">Lucknow, India</span>
+    </div>
+    <span class="status-live" style="color:#5FE3A0;">Open for new projects</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="/" class="logo">Adinexis<span class="dot">.</span></a>
+
+    <nav class="nav-links">
+      <a href="/" class="<%= path === '/' ? 'active' : '' %>">Home</a>
+      <a href="/services" class="<%= path && path.startsWith('/services') ? 'active' : '' %>">Services</a>
+      <a href="/about" class="<%= path === '/about' ? 'active' : '' %>">About</a>
+      <a href="/contact" class="<%= path === '/contact' ? 'active' : '' %>">Contact</a>
+    </nav>
+
+    <div class="nav-cta">
+      <a href="<%= waLinks.jainam %>" target="_blank" rel="noopener" class="btn btn-whatsapp btn-compact">
+        <span class="wa-icon"><%- include('icon-whatsapp') %></span><span class="full-label">WhatsApp Us</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-menu container" id="mobileMenu">
+    <a href="/">Home</a>
+    <a href="/services">Services</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+  </div>
+</header>
+
+<!-- Persistent, high-visibility WhatsApp contact strip -->
+<div class="contact-strip">
+  <div class="container contact-strip-row">
+    <div class="contact-strip-text">
+      <span class="pulse-dot"></span>
+      Talk to a founder directly on WhatsApp — replies within 24 hours
+    </div>
+    <div class="contact-strip-numbers">
+      <a href="<%= waLinks.jainam %>" target="_blank" rel="noopener"><span class="wa-icon"><%- include('icon-whatsapp') %></span> Jainam: <span class="copyable" data-copy="+91 94098 32410" title="Click to copy">+91 94098 32410</span></a>
+      <a href="<%= waLinks.arpit %>" target="_blank" rel="noopener"><span class="wa-icon"><%- include('icon-whatsapp') %></span> Arpit: <span class="copyable" data-copy="+91 90262 57523" title="Click to copy">+91 90262 57523</span></a>
+    </div>
+  </div>
+</div>
+
+<main id="main-content">
